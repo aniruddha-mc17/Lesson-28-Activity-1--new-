@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert, Search and Replace</title>
+</head>
+<body>
+    <h1>Convert, Search and Replace</h1>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script>
+        var x = 70;
+        var y = 50;
+        document.getElementById("demo").innerHTML = x + y;
+        document.getElementById("demo1").innerHTML = String(x) + String(y);
+
+        let str = "Please visit Microsoft!";
+        let edit = str.replace("Microsoft", "Google")
+        document.write( edit + "<br>");
+
+        let text = "Please visit Microsoft!";
+        let result = text.search("Microsoft");
+        document.write("The position of 'Microsoft' is: " + result);
+    </script>
+</body>
+</html>
